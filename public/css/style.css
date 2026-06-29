@@ -1,0 +1,40 @@
+CSS
+/* Fuente moderna y fondo sutil */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Efecto interactivo suave en los inputs y tarjetas */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+}
+
+/* Transición para los botones con hover */
+.btn-success {
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-success:hover {
+    transform: scale(1.02);
+}
+/* Ejercicio 5: Estilos para el mensaje de confirmación exitosa */
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 5px solid #28a745;
+    font-weight: 500;
+}
+
+/* Tablas estilizadas */
+.table thead {
+    background-color: #212529;
+}
